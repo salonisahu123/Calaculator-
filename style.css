@@ -1,0 +1,102 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Calculator box */
+.calcultor {
+  background: #111;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 350px;
+}
+
+/* Display screen */
+#inputbox {
+  width: 100%;
+  height: 80px;
+  border: none;
+  outline: none;
+  background: #000;
+  color: #00ffcc;
+  font-size: 2.2rem;
+  text-align: right;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: inset 0 0 10px rgba(0, 255, 204, 0.2);
+  transition: all 0.3s ease; /* smooth animation */
+}
+
+/* Highlight on focus */
+#inputbox:focus {
+  box-shadow: 0 0 5px #00ffcc, inset 0 0 10px rgba(0, 255, 204, 0.6);
+  background: #001a17;
+  transform: scale(1.02);
+}
+
+/* Button grid */
+.calcultor div {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Buttons */
+button {
+  width: 70px;
+  height: 70px;
+  margin: 5px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #fff;
+  background: #1e1e1e;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background: #333;
+  transform: scale(1.05);
+}
+
+/* Operator buttons */
+.operater {
+  background: #ff9500;
+  color: #fff;
+}
+
+.operater:hover {
+  background: #e68900;
+}
+
+/* Equal button */
+.equal {
+  background: #00c853;
+  color: #fff;
+}
+
+.equal:hover {
+  background: #00e676;
+}
+
+/* Optional: make “AC” and “DEL” smaller font */
+button.operater:nth-child(1),
+button.operater:nth-child(2) {
+  font-size: 1.1rem;
+}
